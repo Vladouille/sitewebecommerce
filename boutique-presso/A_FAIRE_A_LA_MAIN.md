@@ -2,6 +2,12 @@
 
 Lien de base de l'admin : https://admin.shopify.com/store/t1nu75-vm
 
+## Bloquant avant publication de « RESSOR v2 » (relevé le 02/12/2026)
+
+- **Photos produit marquées « LEAMAI pro »** : les 4 photos (et donc les bottes livrées) portent une autre marque que RESSOR. Vendre sous le nom RESSOR un produit siglé LEAMAI expose à un refus Google Merchant Center (marque incohérente entre le titre, le champ fournisseur et les images) et à un risque de pratique trompeuse. Trois options : (a) obtenir du fournisseur une version sans logo ou à ton logo (marque blanche) et de nouvelles photos ; (b) vendre sous la marque LEAMAI, avec RESSOR comme nom de boutique, si le fournisseur t'y autorise par écrit ; (c) au minimum, des photos sans logo visible, à condition que le produit livré soit identique. Les images du site se remplacent dans l'éditeur sans toucher au code.
+- **Format du prix** : il s'affiche « €599,00 » au lieu de « 599,00 € ». Paramètres > Général > Devise de la boutique > Modifier le format : `{{amount_with_comma_separator}} €` et `{{amount_with_comma_separator}} € EUR`. https://admin.shopify.com/store/t1nu75-vm/settings/general
+- **9 liens du pied de page sur 11 mènent à une page introuvable** : les 4 pages (À propos, Livraison, FAQ, Offre pros) sont encore non publiées, et 5 politiques (CGV, retours, mentions légales, livraison, coordonnées) n'ont pas été collées. Publier les pages et coller les politiques (voir plus bas) avant de publier le thème.
+
 ## Bloquant avant tout investissement
 
 1. **Vérifier le nom RESSOR** : recherche sur https://data.inpi.fr (classes 10 et 28 au minimum, plus EUIPO si vente UE), puis disponibilité de `ressor.fr` chez un registraire. Si le nom est pris, me le dire : je change le nom dans tous les fichiers d'un coup.
