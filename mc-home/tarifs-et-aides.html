@@ -31,10 +31,15 @@
   <nav class="nav" id="menu" aria-label="Navigation principale"><ul><li><a href="services/aide-personnes-agees-handicap.html">Personnes âgées</a></li><li><a href="services/garde-enfants.html">Garde d’enfants</a></li><li><a href="services/menage-repassage.html">Ménage</a></li><li><a href="tarifs-et-aides.html" aria-current="page">Tarifs et aides</a></li><li><a href="qui-sommes-nous.html">Qui sommes-nous</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
 </div></header>
 <main id="contenu">
-<section class="page-head"><div class="wrap">
+<section class="page-head"><div class="wrap page-head-grid page-head-grid--img">
+  <div>
   <p class="crumbs"><a href="index.html">Accueil</a> / Tarifs et aides</p>
   <h1>Tarifs et aides financières</h1>
   <p class="intro">Prix à l’heure, cotisations comprises. L’État rembourse 50 % des sommes payées.</p>
+  
+  
+  </div>
+  <div><img class="ph" src="assets/img/maison.jpg" srcset="assets/img/maison-640.jpg 427w, assets/img/maison.jpg 800w" sizes="(min-width: 64rem) 28rem, 100vw" width="800" height="1198" alt="Salon lumineux avec un fauteuil près de la fenêtre" fetchpriority="high" decoding="async"></div>
 </div></section>
 <section class="section"><div class="wrap">
   <h2>Tarifs</h2>
@@ -50,8 +55,9 @@
   <p class="note">Aucune charge en plus : MC Home est l’employeur de l’intervenante.</p>
 </div></section>
 
-<section class="section"><div class="wrap">
+<section class="section bg-sand"><div class="wrap">
   <h2>Estimer votre coût mensuel</h2>
+  <p class="section-intro">Choisissez le service et le nombre d’heures : le coût après crédit d’impôt s’affiche.</p>
   <form class="calc" data-calc onsubmit="return false" aria-label="Estimation du coût mensuel">
   <div class="calc-fields">
     <div><label for="calc-s">Service</label><select id="calc-s" data-calc-service><option value="31">Ménage : 31 € TTC/h</option><option value="31">Garde d’enfants : 31 € TTC/h</option><option value="27">Personnes âgées : 27 € TTC/h</option></select></div>
@@ -66,25 +72,30 @@
   <p class="note">Estimation sur 52 semaines. Si vous touchez l’APA, la PCH ou une aide de la CAF, le crédit d’impôt se calcule sur le reste à votre charge : votre coût baisse encore.</p>
   <!-- QUESTION CLIENT : avance immédiate du crédit d'impôt (Urssaf) proposée ? Ne rien afficher sans confirmation. -->
 </form>
+  
 </div></section>
 
-<section class="section"><div class="wrap prose">
-  <h2>Crédit d’impôt</h2>
-  <ul>
-    <li>Chaque début d’année, nous vous envoyons une attestation fiscale.</li>
-    <li>Imposable : 50 % des sommes payées sont déduites de votre impôt.</li>
-    <li>Non imposable, en activité ou retraité : l’État vous verse ces 50 %.</li>
-    <li>Plafond : 12 000 € de dépenses par an, +1 500 € par enfant à charge ou personne de plus de 65 ans au foyer (15 000 € maximum), 20 000 € en cas d’invalidité.</li>
-  </ul>
-  <!-- QUESTION CLIENT : avance immédiate du crédit d'impôt (Urssaf) proposée ? Ne rien écrire sans confirmation. -->
-  <h2>Aides financières</h2>
-  <ul>
-    <li><strong>APA</strong> : Conseil départemental, personnes âgées en perte d’autonomie</li>
-    <li><strong>PCH</strong> : MDPH, personnes en situation de handicap</li>
-    <li><strong>CAF</strong> : notamment garde des jeunes enfants</li>
-    <li><strong>Caisses de retraite et mutuelles</strong> : selon votre contrat</li>
-  </ul>
-  <p>Nous vous aidons à monter les dossiers. Le crédit d’impôt se calcule sur ce qui reste à votre charge après ces aides.</p>
+<section class="section"><div class="wrap cols">
+  <div class="prose">
+    <h2>Crédit d’impôt</h2>
+    <ul>
+      <li>Chaque début d’année, nous vous envoyons une attestation fiscale.</li>
+      <li>Imposable : 50 % des sommes payées sont déduites de votre impôt.</li>
+      <li>Non imposable, en activité ou retraité : l’État vous verse ces 50 %.</li>
+      <li>Plafond : 12 000 € de dépenses par an, +1 500 € par enfant à charge ou personne de plus de 65 ans au foyer (15 000 € maximum), 20 000 € en cas d’invalidité.</li>
+    </ul>
+    <!-- QUESTION CLIENT : avance immédiate du crédit d'impôt (Urssaf) proposée ? Ne rien écrire sans confirmation. -->
+  </div>
+  <div class="prose">
+    <h2>Aides financières</h2>
+    <ul>
+      <li><strong>APA</strong> : Conseil départemental, personnes âgées en perte d’autonomie</li>
+      <li><strong>PCH</strong> : MDPH, personnes en situation de handicap</li>
+      <li><strong>CAF</strong> : notamment garde des jeunes enfants</li>
+      <li><strong>Caisses de retraite et mutuelles</strong> : selon votre contrat</li>
+    </ul>
+    <p>Nous vous aidons à monter les dossiers. Le crédit d’impôt se calcule sur ce qui reste à votre charge après ces aides.</p>
+  </div>
 </div></section>
 
 </main>

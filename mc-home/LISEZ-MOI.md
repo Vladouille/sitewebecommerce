@@ -5,9 +5,11 @@ Pour le mettre en ligne, déposer **tout le dossier** (sauf `_audit/`, `apercu-s
 
 `apercu-site-complet.html` : les 9 pages dans un seul fichier, navigable, pour montrer le site au client sans hébergement. Ne pas le mettre en ligne (pas de référencement page par page).
 
-## Parti pris graphique (version 2, décembre 2026)
-Minimaliste : une seule police système, texte noir sur blanc, la couleur de marque réservée aux boutons et aux liens, filets fins, faits présentés en tableaux. Aucune illustration décorative.
-Parcours guidé : l'accueil pose une question (« De quoi avez-vous besoin ? ») avec 3 choix et leur prix. Chaque page service suit le même ordre : En bref (prix, public, engagement) → ce qui est inclus → comment ça démarre → estimation → étape suivante (appeler). Les liens sont relatifs : le site fonctionne aussi en ouvrant `index.html` sur un ordinateur.
+## Parti pris graphique (version 3, décembre 2026)
+Couleurs et photos, sans effets : vert de marque (provisoire), fond sable chaud pour les en-têtes et le calculateur, vert pâle pour les étapes et « ce qui est inclus », bandeau vert foncé pour le contact local et le pied de page. Boutons arrondis, cartes à bord fin, aucune ombre décorative ni animation.
+Parcours guidé conservé : l'accueil pose une question (« De quoi avez-vous besoin ? ») avec 3 cartes photo et leur prix. Chaque page service suit le même ordre : en-tête avec prix et photo → En bref → ce qui est inclus → comment ça démarre → estimation → étape suivante (appeler). Les liens sont relatifs : le site fonctionne aussi en ouvrant `index.html` sur un ordinateur.
+
+**Photos provisoires** : 6 photos Pexels (licence gratuite, usage commercial) dans `assets/img/`, sources dans `assets/img/CREDITS.md`. Elles ne montrent ni les gérantes ni les intervenantes de MC Home : à remplacer par de vraies photos dès que possible (une vraie photo des gérantes convertit mieux qu'une banque d'images). Vignettes `-640.jpg` pour les cartes ; poids de l'accueil : 336 Ko.
 
 ## Pages
 | Fichier | Requête visée |
@@ -22,18 +24,18 @@ Parcours guidé : l'accueil pose une question (« De quoi avez-vous besoin ? »)
 | `contact.html` | contact, téléphones (balisage LocalBusiness) |
 | `mentions-legales.html` | obligations légales |
 
-## Vérifications faites (03/12/2026, version 2)
+## Vérifications faites (03/12/2026, version 3)
 - Captures en 375 px et 1440 px de chaque page : aucun débordement horizontal, aucun texte sous 16 px (corps à 18 px).
-- 0 lien interne cassé ; tous les `tel:` au format +33.
+- 162 références internes (liens et images) vérifiées : 0 cassée ; tous les `tel:` au format +33.
 - HTML valide (html-validate, règles standard) sur les 9 pages.
-- Lighthouse (accueil, 3 pages services, tarifs, contact) : performance 100, accessibilité 100, SEO 100, bonnes pratiques 96 (favicon manquant, à faire avec le logo). Décalage de mise en page : 0.
-- Contrastes : 6,8:1 minimum (AA demande 4,5:1).
-- Aperçu mono-fichier testé : navigation par le menu, les choix de l'accueil, le fil d'Ariane, le pied de page et le bouton retour ; aucune erreur JavaScript.
+- Lighthouse mobile : accueil 98 / 100 / 96 / 100 (performance, accessibilité, bonnes pratiques, SEO), pages services, tarifs et qui sommes-nous entre 99 et 100 en performance. Décalage de mise en page : 0. Bonnes pratiques 96 : favicon manquant, à faire avec le logo.
+- Contrastes AA vérifiés sur chaque fond (sable, vert pâle, vert foncé).
+- Aperçu mono-fichier (photos intégrées, 1,5 Mo) testé : navigation par le menu, les cartes de l'accueil, le fil d'Ariane, le pied de page et le bouton retour ; 11 photos affichées ; aucune erreur JavaScript.
 - Calculateur testé : plafond de 12 000 €/an appliqué, alerte affichée au-delà.
 
 ## Avant la mise en ligne (bloquant)
-1. **Couleur** : `--brand` et `--brand-dark` en haut de `styles.css` sont **provisoires**. À remplacer par la couleur du logo.
-2. **Logo** : remplacer le texte « MC Home » dans l'en-tête (commentaire `LOGO` dans chaque page) par `assets/logo-mc-home.png`. Ajouter ensuite un favicon et une image Open Graph à partir du logo.
+1. **Couleurs** : `--brand`, `--brand-dark` et `--deep` en haut de `styles.css` sont **provisoires**. À remplacer par les couleurs du logo.
+2. **Logo** : remplacer le texte « MC Home » et la pastille verte dans l'en-tête (commentaire `LOGO` dans chaque page) par `assets/logo-mc-home.png`. Ajouter ensuite un favicon et une image Open Graph à partir du logo.
 3. **Formulaire** : créer un compte Formspree (gratuit) et remplacer `VOTRE_ID` dans `contact.html`. Sinon, le formulaire n'envoie rien.
 4. **Mentions légales** : compléter l'hébergeur, le n° de TVA intracommunautaire et le prestataire du formulaire (repérés en jaune `[À COMPLÉTER]`).
 5. **Domaine** : le certificat HTTPS actuel est celui d'e-monsite. Il faut l'accès au registrar de mc-home.fr pour pointer le domaine vers le nouvel hébergeur et activer un certificat (Let's Encrypt).
@@ -48,7 +50,8 @@ Parcours guidé : l'accueil pose une question (« De quoi avez-vous besoin ? »)
 ## Photos à fournir (emplacements marqués `PHOTO RÉELLE À FOURNIR`, page Qui sommes-nous)
 - Marion Grand et Caroline Broard (accueil, qui sommes-nous).
 - Façade ou entrée des bureaux.
-- Optionnel : une intervenante en situation, avec accord écrit. Le site fonctionne sans : mieux vaut aucune photo qu'une photo de banque d'images.
+- Une intervenante en situation, avec accord écrit : remplace la photo provisoire de l'accueil (commentaire `PHOTO PROVISOIRE`).
+- Les autres photos Pexels (enfant, linge, salon, rue de Cagnes) peuvent rester, mais des photos réelles seront toujours plus crédibles.
 Format conseillé : JPEG ou WebP, 1600 px de large maximum, moins de 300 Ko chacune.
 
 ## Incohérences de l'ancien site corrigées
