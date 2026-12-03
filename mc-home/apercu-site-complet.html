@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aide à domicile Cagnes-sur-Mer et Nice : seniors, garde d’enfants, ménage | MC Home</title>
+<meta name="description" content="Aide à domicile à Cagnes-sur-Mer et Nice : personnes âgées 13,50 €/h, garde d'enfants et ménage 15,50 €/h après crédit d'impôt. Intervenante attitrée. Agréée qualité depuis 2014.">
+<link rel="canonical" href="https://www.mc-home.fr/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="MC Home">
+<meta property="og:title" content="Aide à domicile Cagnes-sur-Mer et Nice : seniors, garde d'enfants, ménage | MC Home">
+<meta property="og:description" content="Aide à domicile à Cagnes-sur-Mer et Nice : personnes âgées 13,50 €/h, garde d'enfants et ménage 15,50 €/h après crédit d'impôt. Intervenante attitrée. Agréée qualité depuis 2014.">
+<meta property="og:url" content="https://www.mc-home.fr/">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+/* ==========================================================================
+   MC Home — feuille de styles unique
+   ========================================================================== */
+
+/* COULEUR DE MARQUE PROVISOIRE : la palette du site actuel n’a pas pu être
+   extraite (certificat HTTPS cassé). Remplacer --brand et --brand-dark par
+   les couleurs du logo, puis revérifier le contraste du texte blanc sur
+   --brand (4,5:1 minimum). --accent sert uniquement au contour de focus. */
+:root {
+  --brand: #2f5d50;        /* PROVISOIRE : boutons, liens */
+  --brand-dark: #1d3d34;   /* PROVISOIRE : survol */
+  --accent: #2f5d50;       /* PROVISOIRE : contour de focus */
+
+  --ink: #161816;
+  --ink-soft: #565b58;
+  --line: #e1e3e1;
+  --paper: #ffffff;
+  --tint: #f5f6f5;
+
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --wrap: 68rem;
+  --text: 38rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1.125rem/1.6 var(--font);   /* 18 px minimum */
+  padding-bottom: 4.5rem;                 /* barre d’appel mobile */
+}
+
+h1, h2, h3 { line-height: 1.2; margin: 0 0 .75rem; font-weight: 650; letter-spacing: -.01em; }
+h1 { font-size: clamp(1.9rem, 5.5vw, 2.6rem); max-width: 22ch; }
+h2 { font-size: clamp(1.35rem, 3.6vw, 1.6rem); }
+h3 { font-size: 1.15rem; }
+p { margin: 0 0 1em; max-width: var(--text); }
+ul, ol { margin: 0 0 1em; }
+
+a { color: var(--brand); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { color: var(--brand-dark); text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 1.25rem; }
+.section { padding: 3rem 0; border-top: 1px solid var(--line); }
+.intro { font-size: 1.25rem; color: var(--ink-soft); max-width: var(--text); }
+.muted { color: var(--ink-soft); }
+.note { font-size: 1rem; color: var(--ink-soft); }
+.nowrap, a[href^="tel:"] { white-space: nowrap; }
+.todo { background: #fff1c2; padding: 0 .25em; }
+
+.skip { position: absolute; left: -999px; top: 0; z-index: 100; background: var(--ink); color: #fff; padding: .75rem 1rem; }
+.skip:focus { left: 1rem; top: 1rem; }
+
+/* ---------- Boutons ---------- */
+.btn {
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
+  min-height: 48px; padding: .65rem 1.25rem;
+  border: 1px solid var(--brand); border-radius: 4px;
+  background: var(--brand); color: #fff;
+  font: 600 1.0625rem/1.3 var(--font); text-decoration: none; text-align: center;
+}
+.btn:hover { background: var(--brand-dark); border-color: var(--brand-dark); color: #fff; text-decoration: none; }
+.btn--line { background: transparent; color: var(--ink); border-color: var(--ink); }
+.btn--line:hover { background: var(--tint); color: var(--ink); border-color: var(--ink); }
+.btn small { font-weight: 400; font-size: 1rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.5rem 0 0; }
+.actions .btn { flex: 1 1 14rem; }
+
+/* ---------- En-tête ---------- */
+.site-header { background: var(--paper); border-bottom: 1px solid var(--line); }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4rem; }
+.logo { display: inline-flex; align-items: baseline; min-height: 44px; padding: .55rem 0; color: var(--ink); text-decoration: none; font-weight: 700; font-size: 1.35rem; letter-spacing: -.01em; }
+.logo span { font-weight: 400; color: var(--ink-soft); font-size: 1rem; margin-left: .5rem; }
+.phones { display: none; }
+.menu-toggle {
+  min-height: 44px; padding: 0 1rem; border: 1px solid var(--line); border-radius: 4px;
+  background: var(--paper); color: var(--ink); font: 600 1rem var(--font); cursor: pointer;
+}
+.nav ul { list-style: none; margin: 0; padding: 0; }
+.nav a { display: flex; align-items: center; min-height: 48px; color: var(--ink); text-decoration: none; }
+.nav a:hover { text-decoration: underline; }
+.nav a[aria-current="page"] { font-weight: 650; text-decoration: underline; text-decoration-thickness: 2px; }
+.nav li + li { border-top: 1px solid var(--line); }
+.js .nav { display: none; }
+.js .nav.is-open { display: block; padding-bottom: .75rem; }
+
+/* ---------- Barre d’appel mobile ---------- */
+.call-bar {
+  position: fixed; inset: auto 0 0 0; z-index: 50;
+  display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; padding: .5rem;
+  background: var(--paper); border-top: 1px solid var(--line);
+}
+.call-bar .btn { min-height: 52px; padding: .35rem .5rem; font-size: 1rem; }
+.call-bar .btn small { font-size: .95rem; }
+
+/* ---------- Accueil ---------- */
+.hero { padding: 2.5rem 0 3rem; }
+.question { margin-top: 2.5rem; font-size: 1.15rem; }
+.choices { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--ink); max-width: 46rem; }
+.choices li { border-bottom: 1px solid var(--line); }
+.choice {
+  display: grid; grid-template-columns: 1fr auto; gap: .25rem 1.5rem; align-items: start;
+  padding: 1.1rem .25rem; color: var(--ink); text-decoration: none;
+}
+.choice:hover { background: var(--tint); color: var(--ink); }
+.choice:hover .choice-title { text-decoration: underline; }
+.choice-title { font-weight: 650; color: var(--brand); }
+.choice-meta { grid-column: 1; color: var(--ink-soft); font-size: 1rem; }
+.choice-price, .prices td, .calc-result dd, .phones strong, .people a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+.choice-price { grid-column: 2; grid-row: 1 / span 2; text-align: right; font-weight: 650; white-space: nowrap; }
+.choice-price small { display: block; font-weight: 400; font-size: .95rem; color: var(--ink-soft); }
+
+/* Étapes */
+.steps { list-style: none; margin: 1.5rem 0 0; padding: 0; counter-reset: s; display: grid; gap: 0; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 2rem 1fr; padding: 1rem 0; border-top: 1px solid var(--line); }
+.steps li::before { content: counter(s); font-weight: 650; color: var(--ink-soft); }
+.steps strong { display: block; }
+.steps span { color: var(--ink-soft); }
+
+/* Faits (dl en lignes) */
+.facts { margin: 1.5rem 0 0; border-top: 1px solid var(--ink); max-width: 46rem; }
+.facts div { display: grid; gap: .15rem; padding: .9rem 0; border-bottom: 1px solid var(--line); }
+.facts dt { font-weight: 650; }
+.facts dd { margin: 0; color: var(--ink-soft); }
+
+/* Tableau de prix */
+.prices { width: 100%; max-width: 46rem; border-collapse: collapse; margin: 1.5rem 0 .75rem; }
+.prices th, .prices td { text-align: left; padding: .9rem .75rem .9rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.prices thead th { border-bottom: 1px solid var(--ink); font-size: 1rem; color: var(--ink-soft); font-weight: 400; }
+.prices td { white-space: nowrap; }
+.prices .net { font-weight: 650; }
+.prices tbody th { font-weight: 400; }
+
+/* Calculateur */
+.calc { margin-top: 1.5rem; max-width: 46rem; padding: 1.5rem; background: var(--tint); }
+.calc-fields { display: grid; gap: 1rem; }
+label { display: block; font-weight: 600; margin-bottom: .35rem; }
+select, input, textarea {
+  width: 100%; min-height: 48px; padding: .55rem .75rem;
+  font: 1.125rem var(--font); color: var(--ink); background: #fff;
+  border: 1px solid #8a908c; border-radius: 4px;
+}
+.calc-result { margin: 1.25rem 0 0; }
+.calc-result div { display: flex; justify-content: space-between; gap: 1rem; padding: .6rem 0; border-bottom: 1px solid var(--line); }
+.calc-result dt { color: var(--ink-soft); }
+.calc-result dd { margin: 0; font-weight: 600; white-space: nowrap; }
+.calc-result .calc-net { border-bottom: 0; }
+.calc-result .calc-net dt { color: var(--ink); font-weight: 650; }
+.calc-result .calc-net dd { font-size: 1.5rem; }
+.calc-warn { margin: 1rem 0 0; padding: .75rem 1rem; background: #fff; border-left: 3px solid var(--ink); font-size: 1rem; }
+.calc-warn[hidden] { display: none; }
+.calc .note { margin: 1rem 0 0; }
+
+/* Contact */
+.cols { display: grid; gap: 2rem; }
+.people { list-style: none; padding: 0; margin: 0; }
+.people li { padding: .75rem 0; border-bottom: 1px solid var(--line); max-width: none; }
+.people li:first-child { border-top: 1px solid var(--ink); }
+.people a[href^="tel:"] { font-size: 1.3rem; font-weight: 650; }
+address { font-style: normal; margin-bottom: 1rem; }
+.plain { padding-left: 1.1rem; }
+
+/* Emplacement photo : simple aplat neutre */
+.photo { background: var(--tint); min-height: 14rem; display: flex; align-items: flex-end; padding: .75rem 1rem; color: var(--ink-soft); font-size: 1rem; }
+
+/* Étape suivante */
+.next { margin-top: 1rem; padding: 1.5rem; border: 1px solid var(--ink); max-width: 46rem; }
+.next h2 { margin-bottom: .5rem; }
+.next p { margin: 0; }
+
+/* Pages intérieures */
+.page-head { padding: 2rem 0 2.5rem; }
+.crumbs { font-size: 1rem; color: var(--ink-soft); margin: 0 0 1.25rem; }
+.crumbs a { color: var(--ink-soft); }
+.prose ul { padding-left: 1.1rem; }
+.prose li { margin-bottom: .3rem; max-width: var(--text); }
+.prose h2 { margin-top: 2rem; }
+.prose h2:first-child { margin-top: 0; }
+
+/* FAQ */
+.faq { border-top: 1px solid var(--ink); max-width: 46rem; }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { cursor: pointer; list-style: none; position: relative; min-height: 48px; padding: 1rem 2.25rem 1rem 0; font-weight: 600; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: .25rem; top: .9rem; font-weight: 400; font-size: 1.4rem; line-height: 1; color: var(--ink-soft); }
+.faq details[open] summary::after { content: "–"; }
+.faq details > div { padding-bottom: 1rem; color: var(--ink-soft); }
+
+/* Formulaire */
+.form { display: grid; gap: 1rem; max-width: 34rem; }
+.form textarea { min-height: 8rem; resize: vertical; }
+.check { display: flex; gap: .75rem; align-items: flex-start; font-weight: 400; }
+.check input { width: 1.4rem; height: 1.4rem; min-height: 0; margin-top: .25rem; flex: none; }
+.hp { position: absolute; left: -9999px; }
+
+/* Mentions */
+.legal div { padding: .75rem 0; border-bottom: 1px solid var(--line); }
+.legal dt { font-weight: 650; }
+.legal dd { margin: 0; color: var(--ink-soft); }
+
+/* Pied de page */
+.site-footer { border-top: 1px solid var(--line); padding: 2.5rem 0 2rem; font-size: 1rem; color: var(--ink-soft); }
+.site-footer .cols { gap: 1.5rem; }
+.site-footer h2 { font-size: 1rem; color: var(--ink); margin-bottom: .5rem; }
+.site-footer ul { list-style: none; padding: 0; margin: 0; }
+.site-footer li a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink-soft); }
+.site-footer p { margin-bottom: .5rem; }
+
+/* ==========================================================================
+   Tablette et ordinateur
+   ========================================================================== */
+@media (min-width: 48rem) {
+  .section { padding: 4rem 0; }
+  .hero { padding: 4rem 0; }
+  .facts div { grid-template-columns: 16rem 1fr; gap: 1.5rem; }
+  .cols { grid-template-columns: 1fr 1fr; gap: 4rem; }
+  .site-footer .cols { grid-template-columns: 2fr 1fr 1fr; }
+  .calc-fields { grid-template-columns: 1.5fr 1fr; }
+  .legal div { display: grid; grid-template-columns: 16rem 1fr; gap: 1.5rem; }
+}
+
+@media (min-width: 64rem) {
+  body { padding-bottom: 0; }
+  .call-bar, .menu-toggle { display: none; }
+  .site-header { position: sticky; top: 0; z-index: 40; }
+  .phones { display: flex; gap: 2rem; }
+  .phones a { display: flex; flex-direction: column; justify-content: center; min-height: 48px; line-height: 1.25; text-decoration: none; color: var(--ink); }
+  .phones span { font-size: .95rem; color: var(--ink-soft); }
+  .phones strong { font-weight: 650; }
+  .js .nav, .nav { display: block; }
+  .nav ul { display: flex; gap: 2rem; border-top: 1px solid var(--line); }
+  .nav li + li { border-top: 0; }
+  .steps { grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+  .steps li { grid-template-columns: 1fr; align-content: start; gap: .5rem; border-top: 1px solid var(--ink); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}
+@media print {
+  .call-bar, .menu-toggle, .nav { display: none !important; }
+  body { padding-bottom: 0; }
+}
+
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://www.mc-home.fr/#entreprise",
+  "name": "MC Home",
+  "url": "https://www.mc-home.fr/",
+  "email": "info@mc-home.fr",
+  "telephone": "+33618545231",
+  "foundingDate": "2013",
+  "description": "Services à la personne à Cagnes-sur-Mer : ménage, repassage, garde d'enfants, aide aux personnes âgées et en situation de handicap.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "9 rue du Chevalier Martin, résidence Le Sainte-Luce B",
+    "postalCode": "06800",
+    "addressLocality": "Cagnes-sur-Mer",
+    "addressRegion": "Alpes-Maritimes",
+    "addressCountry": "FR"
+  },
+  "areaServed": [
+    "Cagnes-sur-Mer",
+    "Nice",
+    "Alpes-Maritimes"
+  ],
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "name": "Marion Grand",
+      "telephone": "+33618545231",
+      "contactType": "customer service",
+      "availableLanguage": "fr"
+    },
+    {
+      "@type": "ContactPoint",
+      "name": "Caroline Broard",
+      "telephone": "+33612152634",
+      "contactType": "customer service",
+      "availableLanguage": "fr"
+    }
+  ],
+  "priceRange": "27 € – 31 € TTC/h avant crédit d'impôt"
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header"><div class="wrap">
+  <div class="bar">
+    <!-- LOGO : remplacer ce texte par le logo du site actuel (assets/logo-mc-home.png), sans le redessiner -->
+    <a class="logo" href="#index">MC Home<span>Cagnes-sur-Mer</span></a>
+    <div class="phones">
+      <a href="tel:+33618545231"><span>Marion</span><strong>06 18 54 52 31</strong></a>
+      <a href="tel:+33612152634"><span>Caroline</span><strong>06 12 15 26 34</strong></a>
+    </div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+  <nav class="nav" id="menu" aria-label="Navigation principale"><ul><li><a href="#aide-personnes-agees-handicap">Personnes âgées</a></li><li><a href="#garde-enfants">Garde d’enfants</a></li><li><a href="#menage-repassage">Ménage</a></li><li><a href="#tarifs-et-aides">Tarifs et aides</a></li><li><a href="#qui-sommes-nous">Qui sommes-nous</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</div></header>
+<main id="contenu">
+<div class="page" data-page="index" data-title="Aide à domicile Cagnes-sur-Mer et Nice : seniors, garde d'enfants, ménage | MC Home" hidden>
+<section class="hero"><div class="wrap">
+  <h1>Aide à domicile à Cagnes-sur-Mer et Nice</h1>
+  <p class="intro">Entreprise familiale depuis 2013, agréée qualité depuis 2014.<!-- STATUT AUTORISATION À CONFIRMER --> Une intervenante attitrée, présentée chez vous avant la première heure.</p>
+
+  <h2 class="question">De quoi avez-vous besoin ?</h2>
+  <ul class="choices">
+    <li><a class="choice" href="#aide-personnes-agees-handicap">
+      <span class="choice-title">Aider un parent âgé ou en situation de handicap</span>
+      <span class="choice-meta">Courses, repas, toilette, entretien, démarches</span>
+      <span class="choice-price">13,50 €/h<small>27 € TTC</small></span></a></li>
+    <li><a class="choice" href="#garde-enfants">
+      <span class="choice-title">Faire garder mes enfants</span>
+      <span class="choice-meta">Moins de 3 ans, sortie d’école, devoirs, babysitting</span>
+      <span class="choice-price">15,50 €/h<small>31 € TTC</small></span></a></li>
+    <li><a class="choice" href="#menage-repassage">
+      <span class="choice-title">Ménage et repassage</span>
+      <span class="choice-meta">Chez vous, à vos horaires</span>
+      <span class="choice-price">15,50 €/h<small>31 € TTC</small></span></a></li>
+  </ul>
+  <p class="note" style="margin-top:.75rem">Prix par heure après crédit d’impôt de 50 %, cotisations comprises. Non imposable : vous êtes remboursé.<!-- À CONFIRMER CLIENT : tarif 31 € (ancienne FAQ : 23 €) --></p>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Comment ça se passe</h2>
+  <ol class="steps">
+  <li><div><strong>Vous appelez</strong><span>Marion ou Caroline répond. Prix et disponibilités au téléphone.</span></div></li>
+  <li><div><strong>Visite chez vous</strong><span>Une gérante vient avec votre future intervenante. Vous expliquez vos habitudes.</span></div></li>
+  <li><div><strong>Première prestation</strong><span>Votre intervenante attitrée commence. C’est toujours elle qui revient.</span></div></li>
+  <li><div><strong>Attestation fiscale</strong><span>Envoyée chaque début d’année pour récupérer 50 % des sommes payées.</span></div></li>
+</ol>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Nos engagements</h2>
+  <dl class="facts"><div><dt>Une intervenante attitrée</dt><dd>Remplacée pendant ses absences seulement si vous le souhaitez.</dd></div><div><dt>Présentée chez vous</dt><dd>Par l’une des gérantes, avant la première prestation.</dd></div><div><dt>Votre présence n’est pas nécessaire</dt><dd>Remise de clés avec formulaire signé, cahier de liaison à domicile.</dd></div><div><dt>Préavis d’un mois maximum</dt><dd>Aucune durée minimale d’engagement.</dd></div><div><dt>Les gérantes répondent</dt><dd>Par téléphone, SMS ou mail. Pas de standard.</dd></div><div><dt>Démarches prises en charge</dt><dd>APA, PCH, CAF, caisses de retraite, mutuelles.</dd></div></dl>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Estimer votre coût mensuel</h2>
+  <form class="calc" data-calc onsubmit="return false" aria-label="Estimation du coût mensuel">
+  <div class="calc-fields">
+    <div><label for="calc-s-index">Service</label><select id="calc-s-index" data-calc-service><option value="31">Ménage : 31 € TTC/h</option><option value="31">Garde d’enfants : 31 € TTC/h</option><option value="27">Personnes âgées : 27 € TTC/h</option></select></div>
+    <div><label for="calc-h-index">Heures par semaine</label><input id="calc-h-index" type="number" inputmode="decimal" min="1" max="60" step="0.5" value="4" data-calc-hours></div>
+  </div>
+  <dl class="calc-result" aria-live="polite">
+    <div><dt>Facturé par mois</dt><dd data-calc-brut>–</dd></div>
+    <div><dt>Crédit d’impôt (50 %)</dt><dd data-calc-credit>–</dd></div>
+    <div class="calc-net"><dt>Coût réel par mois</dt><dd data-calc-net>–</dd></div>
+  </dl>
+  <p class="calc-warn" data-calc-warn hidden>Au-delà de 12 000 € de dépenses par an, le crédit d’impôt est plafonné. Le plafond monte de 1 500 € par enfant à charge ou personne de plus de 65 ans au foyer (15 000 € maximum), et à 20 000 € en cas d’invalidité. Appelez-nous pour un calcul exact.</p>
+  <p class="note">Estimation sur 52 semaines. Si vous touchez l’APA, la PCH ou une aide de la CAF, le crédit d’impôt se calcule sur le reste à votre charge : votre coût baisse encore.</p>
+  <!-- QUESTION CLIENT : avance immédiate du crédit d'impôt (Urssaf) proposée ? Ne rien afficher sans confirmation. -->
+</form>
+</div></section>
+
+<section class="section"><div class="wrap cols">
+  <div>
+    <h2>Nous joindre</h2>
+    <ul class="people">
+      <li>Marion Grand<br><a href="tel:+33618545231">06 18 54 52 31</a></li>
+      <li>Caroline Broard<br><a href="tel:+33612152634">06 12 15 26 34</a></li>
+      <li><a href="mailto:info@mc-home.fr">info@mc-home.fr</a></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Bureaux</h2>
+    <address>9 rue du Chevalier Martin<br>Résidence Le Sainte-Luce B<br>06800 Cagnes-sur-Mer</address>
+    <ul class="plain muted">
+      <li>Sur rendez-vous</li>
+      <li>Parking public Sainte-Luce en face, 30 minutes gratuites</li>
+      <li>Gare routière à 50 m</li>
+    </ul>
+  </div>
+</div></section>
+</div>
+<div class="page" data-page="aide-personnes-agees-handicap" data-title="Aide à domicile personnes âgées Cagnes-sur-Mer : 13,50 €/h | MC Home" hidden><section class="page-head"><div class="wrap">
+  <p class="crumbs"><a href="#index">Accueil</a> / Personnes âgées ou en situation de handicap</p>
+  <h1>Aide à domicile pour personnes âgées et en situation de handicap</h1>
+  <p class="intro">Pour qu’un proche reste chez lui, avec une intervenante diplômée qui le connaît.</p>
+</div></section>
+<!-- STATUT AUTORISATION À CONFIRMER : depuis 2016, ce service relève de l'autorisation du Conseil départemental.
+     Le site écrit seulement « agréée qualité depuis 2014 » tant que le statut actuel n'est pas confirmé. -->
+<section class="section"><div class="wrap">
+  <h2>En bref</h2>
+  <dl class="facts"><div><dt>Prix</dt><dd>27 € TTC/h, soit <strong>13,50 €/h</strong> après crédit d’impôt</dd></div><div><dt>Pour qui</dt><dd>Personnes âgées, dépendantes, en situation de handicap, de retour d’hospitalisation</dd></div><div><dt>Intervenantes</dt><dd>Diplômées, au moins 3 ans d’expérience, une seule par client</dd></div><div><dt>Plan d’aide</dt><dd>Respecté ; horaires et tâches adaptés aux besoins</dd></div><div><dt>Aides</dt><dd>APA (Conseil départemental), PCH (MDPH), caisses de retraite, mutuelles</dd></div><div><dt>Engagement</dt><dd>Préavis d’un mois maximum</dd></div></dl>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Ce qui est inclus</h2>
+  <ul>
+    <li>Courses</li>
+    <li>Préparation des repas</li>
+    <li>Entretien du logement</li>
+    <li>Démarches administratives</li>
+    <li>Aide à la toilette</li>
+  </ul>
+  <h2>Si vous vivez loin de votre proche</h2>
+  <p>Votre présence n’est pas nécessaire : l’intervenante peut garder un double des clés, avec un formulaire signé. Le cahier de liaison reste au domicile. Pour toute question, vous appelez directement Marion ou Caroline.</p>
+  <h2>Aides financières</h2>
+  <p>Nous vous aidons à monter les dossiers APA et PCH. Le crédit d’impôt s’applique ensuite sur ce qui reste à votre charge : avec une aide, l’heure revient à moins de 13,50 €.</p>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Comment ça démarre</h2>
+  <ol class="steps">
+  <li><div><strong>Vous appelez</strong><span>Marion ou Caroline répond. Prix et disponibilités au téléphone.</span></div></li>
+  <li><div><strong>Visite chez vous</strong><span>Une gérante vient avec votre future intervenante. Vous expliquez vos habitudes.</span></div></li>
+  <li><div><strong>Première prestation</strong><span>Votre intervenante attitrée commence. C’est toujours elle qui revient.</span></div></li>
+  <li><div><strong>Attestation fiscale</strong><span>Envoyée chaque début d’année pour récupérer 50 % des sommes payées.</span></div></li>
+</ol>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Estimer votre coût mensuel</h2>
+  <form class="calc" data-calc onsubmit="return false" aria-label="Estimation du coût mensuel">
+  <div class="calc-fields">
+    <div><label for="calc-s-aide-personnes-agees-handicap">Service</label><select id="calc-s-aide-personnes-agees-handicap" data-calc-service><option value="31">Ménage : 31 € TTC/h</option><option value="31">Garde d’enfants : 31 € TTC/h</option><option value="27" selected>Personnes âgées : 27 € TTC/h</option></select></div>
+    <div><label for="calc-h-aide-personnes-agees-handicap">Heures par semaine</label><input id="calc-h-aide-personnes-agees-handicap" type="number" inputmode="decimal" min="1" max="60" step="0.5" value="4" data-calc-hours></div>
+  </div>
+  <dl class="calc-result" aria-live="polite">
+    <div><dt>Facturé par mois</dt><dd data-calc-brut>–</dd></div>
+    <div><dt>Crédit d’impôt (50 %)</dt><dd data-calc-credit>–</dd></div>
+    <div class="calc-net"><dt>Coût réel par mois</dt><dd data-calc-net>–</dd></div>
+  </dl>
+  <p class="calc-warn" data-calc-warn hidden>Au-delà de 12 000 € de dépenses par an, le crédit d’impôt est plafonné. Le plafond monte de 1 500 € par enfant à charge ou personne de plus de 65 ans au foyer (15 000 € maximum), et à 20 000 € en cas d’invalidité. Appelez-nous pour un calcul exact.</p>
+  <p class="note">Estimation sur 52 semaines. Si vous touchez l’APA, la PCH ou une aide de la CAF, le crédit d’impôt se calcule sur le reste à votre charge : votre coût baisse encore.</p>
+  <!-- QUESTION CLIENT : avance immédiate du crédit d'impôt (Urssaf) proposée ? Ne rien afficher sans confirmation. -->
+</form>
+  <div class="next">
+  <h2>Étape suivante : appelez-nous</h2>
+  <p class="muted">Marion ou Caroline vous donne les disponibilités et organise la visite chez vous.</p>
+  <div class="actions">
+  <a class="btn" href="tel:+33618545231">Appeler Marion<small>06 18 54 52 31</small></a>
+  <a class="btn btn--line" href="tel:+33612152634">Appeler Caroline<small>06 12 15 26 34</small></a>
+</div>
+</div>
+</div></section>
+</div>
+<div class="page" data-page="garde-enfants" data-title="Garde d'enfants à Nice et Cagnes-sur-Mer : 15,50 €/h | MC Home" hidden><section class="page-head"><div class="wrap">
+  <p class="crumbs"><a href="#index">Accueil</a> / Garde d’enfants</p>
+  <h1>Garde d’enfants à domicile</h1>
+  <p class="intro">Quand les horaires de travail ne correspondent pas à ceux de l’école ou de la crèche.</p>
+</div></section>
+<section class="section"><div class="wrap">
+  <h2>En bref</h2>
+  <dl class="facts"><div><dt>Prix</dt><dd>31 € TTC/h, soit <strong>15,50 €/h</strong> après crédit d’impôt<!-- À CONFIRMER CLIENT : même tarif pour les moins de 3 ans ? --></dd></div><div><dt>Âges</dt><dd>Moins de 3 ans (couvert par l’agrément qualité) et plus de 3 ans</dd></div><div><dt>Intervenante</dt><dd>Toujours la même, présentée chez vous avant la première garde</dd></div><div><dt>Ponctuel</dt><dd>Babysitting le soir et le week-end</dd></div><div><dt>Aides</dt><dd>Pour les moins de 6 ans, la CAF peut prendre en charge une partie du coût selon votre situation</dd></div><div><dt>Engagement</dt><dd>Préavis d’un mois maximum</dd></div></dl>
+</div></section>
+
+<section class="section"><div class="wrap cols prose">
+  <div>
+    <h2>Moins de 3 ans</h2>
+    <p>Garde à votre domicile par une personne formée aux tout-petits, recrutée avec soin.</p>
+    <p>Avant de commencer, nous venons noter les habitudes de l’enfant : repas, sommeil, activités, hygiène.</p>
+  </div>
+  <div>
+    <h2>Plus de 3 ans</h2>
+    <ul>
+      <li>Accompagnement à l’école, rehausseurs fournis si besoin</li>
+      <li>Accompagnement aux activités périscolaires</li>
+      <li>Aide aux devoirs</li>
+      <li>Préparation des repas</li>
+      <li>Activités et jeux</li>
+    </ul>
+    <p>L’intervenante applique les règles que vous lui donnez.</p>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Comment ça démarre</h2>
+  <ol class="steps">
+  <li><div><strong>Vous appelez</strong><span>Marion ou Caroline répond. Prix et disponibilités au téléphone.</span></div></li>
+  <li><div><strong>Visite chez vous</strong><span>Une gérante vient avec votre future intervenante. Vous expliquez vos habitudes.</span></div></li>
+  <li><div><strong>Première prestation</strong><span>Votre intervenante attitrée commence. C’est toujours elle qui revient.</span></div></li>
+  <li><div><strong>Attestation fiscale</strong><span>Envoyée chaque début d’année pour récupérer 50 % des sommes payées.</span></div></li>
+</ol>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Estimer votre coût mensuel</h2>
+  <form class="calc" data-calc onsubmit="return false" aria-label="Estimation du coût mensuel">
+  <div class="calc-fields">
+    <div><label for="calc-s-garde-enfants">Service</label><select id="calc-s-garde-enfants" data-calc-service><option value="31">Ménage : 31 € TTC/h</option><option value="31" selected>Garde d’enfants : 31 € TTC/h</option><option value="27">Personnes âgées : 27 € TTC/h</option></select></div>
+    <div><label for="calc-h-garde-enfants">Heures par semaine</label><input id="calc-h-garde-enfants" type="number" inputmode="decimal" min="1" max="60" step="0.5" value="4" data-calc-hours></div>
+  </div>
+  <dl class="calc-result" aria-live="polite">
+    <div><dt>Facturé par mois</dt><dd data-calc-brut>–</dd></div>
+    <div><dt>Crédit d’impôt (50 %)</dt><dd data-calc-credit>–</dd></div>
+    <div class="calc-net"><dt>Coût réel par mois</dt><dd data-calc-net>–</dd></div>
+  </dl>
+  <p class="calc-warn" data-calc-warn hidden>Au-delà de 12 000 € de dépenses par an, le crédit d’impôt est plafonné. Le plafond monte de 1 500 € par enfant à charge ou personne de plus de 65 ans au foyer (15 000 € maximum), et à 20 000 € en cas d’invalidité. Appelez-nous pour un calcul exact.</p>
+  <p class="note">Estimation sur 52 semaines. Si vous touchez l’APA, la PCH ou une aide de la CAF, le crédit d’impôt se calcule sur le reste à votre charge : votre coût baisse encore.</p>
+  <!-- QUESTION CLIENT : avance immédiate du crédit d'impôt (Urssaf) proposée ? Ne rien afficher sans confirmation. -->
+</form>
+  <div class="next">
+  <h2>Étape suivante : appelez-nous</h2>
+  <p class="muted">Marion ou Caroline vous donne les disponibilités et organise la visite chez vous.</p>
+  <div class="actions">
+  <a class="btn" href="tel:+33618545231">Appeler Marion<small>06 18 54 52 31</small></a>
+  <a class="btn btn--line" href="tel:+33612152634">Appeler Caroline<small>06 12 15 26 34</small></a>
+</div>
+</div>
+</div></section>
+</div>
+<div class="page" data-page="menage-repassage" data-title="Ménage et repassage à Cagnes-sur-Mer : 15,50 €/h | MC Home" hidden><section class="page-head"><div class="wrap">
+  <p class="crumbs"><a href="#index">Accueil</a> / Ménage et repassage</p>
+  <h1>Ménage et repassage à domicile</h1>
+  <p class="intro">Une intervenante attitrée, à vos horaires, selon vos consignes.</p>
+</div></section>
+<section class="section"><div class="wrap">
+  <h2>En bref</h2>
+  <dl class="facts"><div><dt>Prix</dt><dd>31 € TTC/h, soit <strong>15,50 €/h</strong> après crédit d’impôt<!-- À CONFIRMER CLIENT : 31 € (ancienne FAQ : 23 €) --></dd></div><div><dt>Inclus</dt><dd>Ménage et repassage</dd></div><div><dt>Fréquence</dt><dd>Chaque semaine, tous les quinze jours ou selon vos besoins</dd></div><div><dt>Intervenante</dt><dd>Toujours la même, présentée chez vous avant la première prestation</dd></div><div><dt>Si vous êtes absent</dt><dd>Remise de clés avec formulaire signé, cahier de liaison</dd></div><div><dt>Engagement</dt><dd>Préavis d’un mois maximum</dd></div></dl>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Comment ça démarre</h2>
+  <ol class="steps">
+  <li><div><strong>Vous appelez</strong><span>Marion ou Caroline répond. Prix et disponibilités au téléphone.</span></div></li>
+  <li><div><strong>Visite chez vous</strong><span>Une gérante vient avec votre future intervenante. Vous expliquez vos habitudes.</span></div></li>
+  <li><div><strong>Première prestation</strong><span>Votre intervenante attitrée commence. C’est toujours elle qui revient.</span></div></li>
+  <li><div><strong>Attestation fiscale</strong><span>Envoyée chaque début d’année pour récupérer 50 % des sommes payées.</span></div></li>
+</ol>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Estimer votre coût mensuel</h2>
+  <form class="calc" data-calc onsubmit="return false" aria-label="Estimation du coût mensuel">
+  <div class="calc-fields">
+    <div><label for="calc-s-menage-repassage">Service</label><select id="calc-s-menage-repassage" data-calc-service><option value="31" selected>Ménage : 31 € TTC/h</option><option value="31">Garde d’enfants : 31 € TTC/h</option><option value="27">Personnes âgées : 27 € TTC/h</option></select></div>
+    <div><label for="calc-h-menage-repassage">Heures par semaine</label><input id="calc-h-menage-repassage" type="number" inputmode="decimal" min="1" max="60" step="0.5" value="4" data-calc-hours></div>
+  </div>
+  <dl class="calc-result" aria-live="polite">
+    <div><dt>Facturé par mois</dt><dd data-calc-brut>–</dd></div>
+    <div><dt>Crédit d’impôt (50 %)</dt><dd data-calc-credit>–</dd></div>
+    <div class="calc-net"><dt>Coût réel par mois</dt><dd data-calc-net>–</dd></div>
+  </dl>
+  <p class="calc-warn" data-calc-warn hidden>Au-delà de 12 000 € de dépenses par an, le crédit d’impôt est plafonné. Le plafond monte de 1 500 € par enfant à charge ou personne de plus de 65 ans au foyer (15 000 € maximum), et à 20 000 € en cas d’invalidité. Appelez-nous pour un calcul exact.</p>
+  <p class="note">Estimation sur 52 semaines. Si vous touchez l’APA, la PCH ou une aide de la CAF, le crédit d’impôt se calcule sur le reste à votre charge : votre coût baisse encore.</p>
+  <!-- QUESTION CLIENT : avance immédiate du crédit d'impôt (Urssaf) proposée ? Ne rien afficher sans confirmation. -->
+</form>
+  <div class="next">
+  <h2>Étape suivante : appelez-nous</h2>
+  <p class="muted">Marion ou Caroline vous donne les disponibilités et organise la visite chez vous.</p>
+  <div class="actions">
+  <a class="btn" href="tel:+33618545231">Appeler Marion<small>06 18 54 52 31</small></a>
+  <a class="btn btn--line" href="tel:+33612152634">Appeler Caroline<small>06 12 15 26 34</small></a>
+</div>
+</div>
+</div></section>
+</div>
+<div class="page" data-page="tarifs-et-aides" data-title="Tarifs aide à domicile Cagnes-sur-Mer et crédit d'impôt | MC Home" hidden><section class="page-head"><div class="wrap">
+  <p class="crumbs"><a href="#index">Accueil</a> / Tarifs et aides</p>
+  <h1>Tarifs et aides financières</h1>
+  <p class="intro">Prix à l’heure, cotisations comprises. L’État rembourse 50 % des sommes payées.</p>
+</div></section>
+<section class="section"><div class="wrap">
+  <h2>Tarifs</h2>
+  <table class="prices">
+    <thead><tr><th scope="col">Service</th><th scope="col">TTC</th><th scope="col">Après crédit d’impôt</th></tr></thead>
+    <tbody>
+      <!-- À CONFIRMER CLIENT : 31 €/h (ancienne FAQ : 23 €), et même tarif pour la garde des moins de 3 ans ? -->
+      <tr><th scope="row">Personnes âgées ou handicapées<!-- STATUT AUTORISATION À CONFIRMER --></th><td>27 €/h</td><td class="net">13,50 €/h</td></tr>
+      <tr><th scope="row">Garde d’enfants</th><td>31 €/h</td><td class="net">15,50 €/h</td></tr>
+      <tr><th scope="row">Ménage, repassage</th><td>31 €/h</td><td class="net">15,50 €/h</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Aucune charge en plus : MC Home est l’employeur de l’intervenante.</p>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Estimer votre coût mensuel</h2>
+  <form class="calc" data-calc onsubmit="return false" aria-label="Estimation du coût mensuel">
+  <div class="calc-fields">
+    <div><label for="calc-s-tarifs-et-aides">Service</label><select id="calc-s-tarifs-et-aides" data-calc-service><option value="31">Ménage : 31 € TTC/h</option><option value="31">Garde d’enfants : 31 € TTC/h</option><option value="27">Personnes âgées : 27 € TTC/h</option></select></div>
+    <div><label for="calc-h-tarifs-et-aides">Heures par semaine</label><input id="calc-h-tarifs-et-aides" type="number" inputmode="decimal" min="1" max="60" step="0.5" value="4" data-calc-hours></div>
+  </div>
+  <dl class="calc-result" aria-live="polite">
+    <div><dt>Facturé par mois</dt><dd data-calc-brut>–</dd></div>
+    <div><dt>Crédit d’impôt (50 %)</dt><dd data-calc-credit>–</dd></div>
+    <div class="calc-net"><dt>Coût réel par mois</dt><dd data-calc-net>–</dd></div>
+  </dl>
+  <p class="calc-warn" data-calc-warn hidden>Au-delà de 12 000 € de dépenses par an, le crédit d’impôt est plafonné. Le plafond monte de 1 500 € par enfant à charge ou personne de plus de 65 ans au foyer (15 000 € maximum), et à 20 000 € en cas d’invalidité. Appelez-nous pour un calcul exact.</p>
+  <p class="note">Estimation sur 52 semaines. Si vous touchez l’APA, la PCH ou une aide de la CAF, le crédit d’impôt se calcule sur le reste à votre charge : votre coût baisse encore.</p>
+  <!-- QUESTION CLIENT : avance immédiate du crédit d'impôt (Urssaf) proposée ? Ne rien afficher sans confirmation. -->
+</form>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Crédit d’impôt</h2>
+  <ul>
+    <li>Chaque début d’année, nous vous envoyons une attestation fiscale.</li>
+    <li>Imposable : 50 % des sommes payées sont déduites de votre impôt.</li>
+    <li>Non imposable, en activité ou retraité : l’État vous verse ces 50 %.</li>
+    <li>Plafond : 12 000 € de dépenses par an, +1 500 € par enfant à charge ou personne de plus de 65 ans au foyer (15 000 € maximum), 20 000 € en cas d’invalidité.</li>
+  </ul>
+  <!-- QUESTION CLIENT : avance immédiate du crédit d'impôt (Urssaf) proposée ? Ne rien écrire sans confirmation. -->
+  <h2>Aides financières</h2>
+  <ul>
+    <li><strong>APA</strong> : Conseil départemental, personnes âgées en perte d’autonomie</li>
+    <li><strong>PCH</strong> : MDPH, personnes en situation de handicap</li>
+    <li><strong>CAF</strong> : notamment garde des jeunes enfants</li>
+    <li><strong>Caisses de retraite et mutuelles</strong> : selon votre contrat</li>
+  </ul>
+  <p>Nous vous aidons à monter les dossiers. Le crédit d’impôt se calcule sur ce qui reste à votre charge après ces aides.</p>
+</div></section>
+</div>
+<div class="page" data-page="qui-sommes-nous" data-title="Qui sommes-nous : entreprise familiale d'aide à domicile à Cagnes-sur-Mer | MC Home" hidden><section class="page-head"><div class="wrap">
+  <p class="crumbs"><a href="#index">Accueil</a> / Qui sommes-nous</p>
+  <h1>Une entreprise familiale à Cagnes-sur-Mer</h1>
+  <p class="intro">MC Home est dirigée par ses deux co-gérantes, Marion Grand et Caroline Broard, qui choisissent elles-mêmes les intervenantes.</p>
+</div></section>
+<section class="section"><div class="wrap cols">
+  <div>
+    <dl class="facts"><div><dt>Société</dt><dd>MC Home, SARL familiale</dd></div><div><dt>Création</dt><dd>Fin 2013, à Cagnes-sur-Mer</dd></div><div><dt>Co-gérantes</dt><dd>Marion Grand et Caroline Broard</dd></div><div><dt>Agrément qualité</dt><dd>Depuis le 15 septembre 2014<!-- STATUT AUTORISATION À CONFIRMER --></dd></div><div><dt>Public couvert</dt><dd>Personnes âgées, dépendantes, en situation de handicap, retour d’hospitalisation, enfants de moins de 3 ans</dd></div><div><dt>Référencement</dt><dd>Annuaire officiel <a href="https://www.pour-les-personnes-agees.gouv.fr/annuaire-service-aide-accompagnement-domicile/alpes-maritimes-06/cagnes-sur-mer-06800/mc-home/060027992" rel="noopener">pour-les-personnes-agees.gouv.fr</a>, FINESS 060027992</dd></div><div><dt>Zone</dt><dd>Cagnes-sur-Mer, Nice et communes voisines</dd></div></dl>
+  </div>
+  <!-- PHOTO RÉELLE À FOURNIR : Marion Grand et Caroline Broard -->
+  <div class="photo" role="img" aria-label="Emplacement photo : Marion Grand et Caroline Broard">Photo des gérantes à fournir</div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Notre façon de travailler</h2>
+  <dl class="facts"><div><dt>Une intervenante par client</dt><dd>Remplacée seulement si vous le souhaitez</dd></div><div><dt>Présentation à domicile</dt><dd>Avant toute nouvelle prestation</dd></div><div><dt>Clés et cahier de liaison</dt><dd>Formulaire de remise de clés signé</dd></div><div><dt>Contrat souple</dt><dd>Préavis d’un mois maximum</dd></div><div><dt>Contact direct</dt><dd>Les gérantes répondent par téléphone, SMS ou mail</dd></div></dl>
+</div></section>
+
+<section class="section"><div class="wrap cols">
+  <div>
+    <h2>Nous rencontrer</h2>
+    <address>9 rue du Chevalier Martin<br>Résidence Le Sainte-Luce B<br>06800 Cagnes-sur-Mer</address>
+    <ul class="plain muted">
+      <li>Sur rendez-vous</li>
+      <li>Parking public Sainte-Luce en face, 30 minutes gratuites</li>
+      <li>Gare routière à 50 m</li>
+    </ul>
+  </div>
+  <!-- PHOTO RÉELLE À FOURNIR : façade ou entrée des bureaux -->
+  <div class="photo" role="img" aria-label="Emplacement photo : les bureaux">Photo des bureaux à fournir</div>
+</div></section>
+</div>
+<div class="page" data-page="faq" data-title="Questions fréquentes sur l'aide à domicile à Cagnes-sur-Mer | MC Home" hidden><section class="page-head"><div class="wrap">
+  <p class="crumbs"><a href="#index">Accueil</a> / Questions fréquentes</p>
+  <h1>Questions fréquentes</h1>
+  <p class="intro">Une autre question ? Appelez Marion ou Caroline.</p>
+</div></section>
+<section class="section"><div class="wrap">
+  <div class="faq"><details><summary>Combien coûte une heure ?</summary><div><p>31 € TTC pour le ménage, le repassage et la garde d’enfants. 27 € TTC pour l’aide aux personnes âgées ou en situation de handicap. Après le crédit d’impôt de 50 %, vous payez 15,50 € ou 13,50 € de l’heure.</p><!-- À CONFIRMER CLIENT : l'ancienne FAQ indiquait 23 €/h --></div></details><details><summary>Est-ce toujours la même intervenante ?</summary><div><p>Oui. Chaque client a une intervenante attitrée. Pendant ses absences, elle n’est remplacée que si vous le souhaitez.</p></div></details><details><summary>Dois-je être présent pendant l’intervention ?</summary><div><p>Non. Votre intervenante peut garder un double des clés, après signature d’un formulaire de remise de clés par vous deux. Un cahier de liaison reste chez vous.</p></div></details><details><summary>Y a-t-il des charges à payer en plus ?</summary><div><p>Non. Le tarif comprend toutes les cotisations. MC Home est l’employeur de l’intervenante.</p></div></details><details><summary>Je ne suis pas imposable. Suis-je remboursé ?</summary><div><p>Oui, que vous soyez en activité ou à la retraite. L’attestation fiscale envoyée chaque début d’année suffit pour votre déclaration.</p></div></details><details><summary>Quelle est la durée d’engagement ?</summary><div><p>Aucune durée minimale. Le préavis est d’un mois maximum.</p></div></details><details><summary>Aidez-vous pour l’APA, la PCH ou la CAF ?</summary><div><p>Oui. Nous travaillons avec le Conseil départemental (APA), la MDPH (PCH), la CAF, les caisses de retraite et les mutuelles, et nous vous aidons à monter les dossiers.</p></div></details><details><summary>Gardez-vous les enfants de moins de 3 ans ?</summary><div><p>Oui, cette garde est couverte par notre agrément qualité. Avant de commencer, nous venons noter les habitudes de l’enfant : repas, sommeil, activités, hygiène.</p></div></details><details><summary>Où intervenez-vous ?</summary><div><p>Cagnes-sur-Mer, Nice et les communes voisines. Appelez-nous pour vérifier votre adresse.</p></div></details><details><summary>Peut-on vous rencontrer ?</summary><div><p>Oui, sur rendez-vous, 9 rue du Chevalier Martin à Cagnes-sur-Mer. Parking public Sainte-Luce en face (30 minutes gratuites), gare routière à 50 m.</p></div></details></div>
+  <div class="next">
+  <h2>Étape suivante : appelez-nous</h2>
+  <p class="muted">Elles répondent elles-mêmes, par téléphone ou par SMS.</p>
+  <div class="actions">
+  <a class="btn" href="tel:+33618545231">Appeler Marion<small>06 18 54 52 31</small></a>
+  <a class="btn btn--line" href="tel:+33612152634">Appeler Caroline<small>06 12 15 26 34</small></a>
+</div>
+</div>
+</div></section>
+</div>
+<div class="page" data-page="contact" data-title="Contact MC Home, aide à domicile à Cagnes-sur-Mer : 06 18 54 52 31" hidden><section class="page-head"><div class="wrap">
+  <p class="crumbs"><a href="#index">Accueil</a> / Contact</p>
+  <h1>Contact</h1>
+  <p class="intro">Le plus rapide est d’appeler : les gérantes répondent elles-mêmes.</p>
+</div></section>
+<section class="section"><div class="wrap cols">
+  <div>
+    <h2>Téléphone et SMS</h2>
+    <ul class="people">
+      <li>Marion Grand<br><a href="tel:+33618545231">06 18 54 52 31</a></li>
+      <li>Caroline Broard<br><a href="tel:+33612152634">06 12 15 26 34</a></li>
+    </ul>
+    <h2 style="margin-top:2rem">Mail</h2>
+    <p><a href="mailto:info@mc-home.fr">info@mc-home.fr</a></p>
+    <h2 style="margin-top:2rem">Bureaux</h2>
+    <address>9 rue du Chevalier Martin<br>Résidence Le Sainte-Luce B<br>06800 Cagnes-sur-Mer</address>
+    <p class="muted">Sur rendez-vous. Parking public Sainte-Luce en face (30 minutes gratuites), gare routière à 50 m.</p>
+  </div>
+  <div>
+    <h2>Être rappelé</h2>
+    <!-- FORMULAIRE : remplacer VOTRE_ID par l'identifiant Formspree du client (formspree.io, offre gratuite),
+         ou remplacer l'action par mailto:info@mc-home.fr?subject=Demande%20site. -->
+    <form class="form" action="https://formspree.io/f/VOTRE_ID" method="post">
+      <div><label for="nom">Nom et prénom</label><input id="nom" name="nom" autocomplete="name" required></div>
+      <div><label for="telephone">Téléphone</label><input id="telephone" name="telephone" type="tel" autocomplete="tel" required></div>
+      <div><label for="email">Email (facultatif)</label><input id="email" name="email" type="email" autocomplete="email"></div>
+      <div><label for="service">Service</label>
+        <select id="service" name="service">
+          <option>Personnes âgées ou handicapées</option>
+          <option>Garde d’enfants</option>
+          <option>Ménage, repassage</option>
+          <option>Autre question</option>
+        </select></div>
+      <div><label for="message">Votre besoin</label><textarea id="message" name="message" placeholder="Commune, heures par semaine, jours souhaités"></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="site">Ne pas remplir</label><input id="site" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+      <label class="check"><input type="checkbox" name="consentement" value="oui" required> <span>J’accepte que MC Home utilise ces informations pour me recontacter au sujet de ma demande. Elles ne sont ni vendues ni cédées. Voir les <a href="#mentions-legales">mentions légales</a>.</span></label>
+      <button class="btn" type="submit">Envoyer</button>
+    </form>
+  </div>
+</div></section>
+</div>
+<div class="page" data-page="mentions-legales" data-title="Mentions légales | MC Home, aide à domicile à Cagnes-sur-Mer" hidden><section class="page-head"><div class="wrap">
+  <p class="crumbs"><a href="#index">Accueil</a> / Mentions légales</p>
+  <h1>Mentions légales</h1>
+  <p class="intro">Dernière mise à jour : décembre 2026.</p>
+</div></section>
+<section class="section"><div class="wrap prose">
+  <h2>Éditeur du site</h2>
+  <dl class="legal">
+    <div><dt>Raison sociale</dt><dd>MC Home</dd></div>
+    <div><dt>Forme juridique</dt><dd>SARL au capital de 5 000 €</dd></div>
+    <div><dt>SIREN</dt><dd>798 144 689, RCS Antibes</dd></div>
+    <div><dt>Siège social</dt><dd>9 rue du Chevalier Martin, résidence Le Sainte-Luce B, 06800 Cagnes-sur-Mer</dd></div>
+    <div><dt>TVA intracommunautaire</dt><dd><span class="todo">[À COMPLÉTER]</span></dd></div>
+    <div><dt>Co-gérantes, directrices de la publication</dt><dd>Marion Grand et Caroline Broard</dd></div>
+    <div><dt>Contact</dt><dd><a href="mailto:info@mc-home.fr">info@mc-home.fr</a>, <a href="tel:+33618545231">06 18 54 52 31</a>, <a href="tel:+33612152634">06 12 15 26 34</a></dd></div>
+    <div><dt>Agrément</dt><dd>Agrément qualité services à la personne du 15 septembre 2014. FINESS 060027992.<!-- STATUT AUTORISATION À CONFIRMER + numéro d'agrément ou d'autorisation à ajouter --></dd></div>
+  </dl>
+  <h2>Hébergement</h2>
+  <p><span class="todo">[À COMPLÉTER : raison sociale, adresse et téléphone de l’hébergeur]</span></p>
+  <h2>Propriété intellectuelle</h2>
+  <p>Le nom MC Home, le logo, les textes et les photos de ce site appartiennent à MC Home. Toute reproduction sans autorisation écrite est interdite.</p>
+  <h2 id="donnees-ml">Données personnelles</h2>
+  <p>Le formulaire de contact recueille votre nom, votre téléphone, votre email (facultatif) et votre message, uniquement pour vous recontacter au sujet de votre demande. Ces données sont destinées à MC Home et ne sont ni vendues ni cédées.</p>
+  <p>Elles transitent par le service d’envoi de formulaires <span class="todo">[À COMPLÉTER : Formspree ou autre]</span>, sous-traitant, et sont conservées 3 ans après le dernier échange.</p>
+  <p>Vous pouvez y accéder, les faire rectifier ou supprimer, et vous opposer à leur utilisation en écrivant à <a href="mailto:info@mc-home.fr">info@mc-home.fr</a>. Vous pouvez aussi saisir la CNIL (cnil.fr).</p>
+  <h2>Cookies</h2>
+  <p>Ce site ne dépose aucun cookie et n’utilise aucun outil de mesure d’audience.</p>
+</div></section>
+<!-- Modèle à faire valider par un professionnel du droit. -->
+</div>
+</main>
+<footer class="site-footer"><div class="wrap cols">
+  <div>
+    <h2>MC Home</h2>
+    <p>SARL familiale de services à la personne, Cagnes-sur-Mer, depuis 2013. Agréée qualité depuis le 15 septembre 2014.</p>
+    <p>9 rue du Chevalier Martin, 06800 Cagnes-sur-Mer. Sur rendez-vous.</p>
+  </div>
+  <div>
+    <h2>Contact</h2>
+    <ul><li><a href="tel:+33618545231">Marion 06 18 54 52 31</a></li><li><a href="tel:+33612152634">Caroline 06 12 15 26 34</a></li><li><a href="mailto:info@mc-home.fr">info@mc-home.fr</a></li></ul>
+  </div>
+  <div>
+    <h2>Informations</h2>
+    <ul><li><a href="#tarifs-et-aides">Tarifs et aides</a></li><li><a href="#faq">Questions fréquentes</a></li><li><a href="#mentions-legales">Mentions légales</a></li></ul>
+  </div>
+</div></footer>
+<nav class="call-bar" aria-label="Appeler MC Home">
+  <a class="btn" href="tel:+33618545231">Marion<small>06 18 54 52 31</small></a>
+  <a class="btn" href="tel:+33612152634">Caroline<small>06 12 15 26 34</small></a>
+</nav>
+<script>
+/* MC Home — menu mobile + calculateur de coût après crédit d'impôt */
+(function () {
+  "use strict";
+  document.documentElement.classList.add("js");
+
+  /* ---------- Menu mobile ---------- */
+  var toggle = document.querySelector(".menu-toggle");
+  var nav = document.getElementById("menu");
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.textContent = open ? "Fermer" : "Menu";
+    });
+  }
+
+  /* ---------- Calculateur ----------
+     Règles (service-public.gouv.fr, fiche F12) :
+     - crédit d'impôt = 50 % des dépenses ;
+     - plafond de base : 12 000 € de dépenses par an et par foyer
+       (+1 500 € par enfant à charge ou membre du foyer de plus de 65 ans,
+       maximum 15 000 € ; 20 000 € en cas d'invalidité).
+     On applique le plafond de base pour ne jamais promettre trop. */
+  var PLAFOND = 12000;
+  var SEMAINES_PAR_MOIS = 52 / 12;
+  var euro = new Intl.NumberFormat("fr-FR", { style: "currency", currency: "EUR", maximumFractionDigits: 0 });
+
+  function run(calc) {
+    var service = calc.querySelector("[data-calc-service]");
+    var hours = calc.querySelector("[data-calc-hours]");
+    var out = {
+      brut: calc.querySelector("[data-calc-brut]"),
+      credit: calc.querySelector("[data-calc-credit]"),
+      net: calc.querySelector("[data-calc-net]"),
+      warn: calc.querySelector("[data-calc-warn]")
+    };
+
+    function update() {
+      var rate = parseFloat(service.value) || 0;
+      var h = parseFloat(String(hours.value).replace(",", ".")) || 0;
+      if (h < 0) h = 0;
+      if (h > 60) h = 60;
+      var mensuel = h * SEMAINES_PAR_MOIS * rate;
+      var annuel = mensuel * 12;
+      var creditAnnuel = Math.min(annuel, PLAFOND) * 0.5;
+      var creditMensuel = creditAnnuel / 12;
+      out.brut.textContent = euro.format(mensuel);
+      out.credit.textContent = "− " + euro.format(creditMensuel);
+      out.net.textContent = euro.format(mensuel - creditMensuel);
+      out.warn.hidden = annuel <= PLAFOND;
+    }
+
+    service.addEventListener("change", update);
+    hours.addEventListener("input", update);
+    update();
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll("[data-calc]"), run);
+})();
+
+</script>
+<script>
+(function(){
+  var pages=document.querySelectorAll('.page'), links=document.querySelectorAll('.nav a');
+  function show(){
+    var id=(location.hash||'#index').slice(1);
+    var known=Array.prototype.some.call(pages,function(p){return p.dataset.page===id;});
+    if(!known){ if(document.querySelector('.page:not([hidden])')){return;} id='index'; }
+    pages.forEach(function(p){var on=p.dataset.page===id; p.hidden=!on; if(on){document.title=p.dataset.title;}});
+    links.forEach(function(a){ if(a.getAttribute('href')==='#'+id){a.setAttribute('aria-current','page');} else {a.removeAttribute('aria-current');} });
+    var nav=document.getElementById('menu'); if(nav){nav.classList.remove('is-open');}
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',show); show();
+})();
+</script>
+</body>
+</html>
